@@ -16,7 +16,7 @@
   id: TDFEngineerStatue
   parent: BaseStructure
   name: statue of a slain tdf
-  suffix: Oni
+  suffix: Moth
   description: A statue of a Moth, who froze so others could be warm.
   components:
   - type: Sprite
